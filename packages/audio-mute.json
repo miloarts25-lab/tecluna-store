@@ -1,0 +1,11 @@
+{
+  "slug": "audio-mute",
+  "name": "Audio Mute",
+  "category": "Plugins",
+  "version": "1.0.2",
+  "origin": "Externo",
+  "kind": "external",
+  "description": "Basado en Fred Emmott · Silenciar, activar y alternar audio por dispositivo.",
+  "externalUrl": "https://github.com/fredemmott/StreamDeck-AudioMute/releases/download/v3.3.1/com.fredemmott.micmutetoggle.streamDeckPlugin",
+  "schema": 1
+}

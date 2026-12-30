@@ -1,0 +1,11 @@
+{
+  "slug": "voicemod",
+  "name": "Voicemod",
+  "category": "Plugins",
+  "version": "1.0.2",
+  "origin": "Externo",
+  "kind": "external",
+  "description": "Integración local con Voicemod para Windows.",
+  "externalUrl": "https://www.voicemod.net/",
+  "schema": 1
+}

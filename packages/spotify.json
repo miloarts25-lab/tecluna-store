@@ -1,0 +1,119 @@
+{
+  "slug": "spotify",
+  "name": "Spotify",
+  "icon": "AudioLines",
+  "version": "1.0",
+  "items": [
+    {
+      "name": "Reproducir / Pausa",
+      "icon": "Play",
+      "kind": "media",
+      "value": "spotify:play",
+      "color": 5
+    },
+    {
+      "name": "Pista anterior",
+      "icon": "SkipBack",
+      "kind": "media",
+      "value": "spotify:prev",
+      "color": 0
+    },
+    {
+      "name": "Pista siguiente",
+      "icon": "SkipForward",
+      "kind": "media",
+      "value": "spotify:next",
+      "color": 0
+    },
+    {
+      "name": "Marcar momento",
+      "icon": "Bookmark",
+      "kind": "media",
+      "value": "spotify:mark",
+      "color": 5
+    },
+    {
+      "name": "Volver a la marca",
+      "icon": "MapPin",
+      "kind": "media",
+      "value": "spotify:recall",
+      "color": 5
+    },
+    {
+      "name": "Desde el inicio",
+      "icon": "RotateCcw",
+      "kind": "media",
+      "value": "spotify:begin",
+      "color": 0
+    },
+    {
+      "name": "Retroceder 15 s",
+      "icon": "Rewind",
+      "kind": "media",
+      "value": "spotify:backward",
+      "color": 0
+    },
+    {
+      "name": "Avanzar 15 s",
+      "icon": "FastForward",
+      "kind": "media",
+      "value": "spotify:forward",
+      "color": 0
+    },
+    {
+      "name": "Aleatorio",
+      "icon": "Shuffle",
+      "kind": "media",
+      "value": "spotify:shuffle",
+      "color": 0
+    },
+    {
+      "name": "Repetir",
+      "icon": "Repeat",
+      "kind": "media",
+      "value": "spotify:repeat",
+      "color": 0
+    },
+    {
+      "name": "Reproducir",
+      "icon": "Play",
+      "kind": "media",
+      "value": "spotify:start",
+      "color": 0
+    },
+    {
+      "name": "Pausar",
+      "icon": "Pause",
+      "kind": "media",
+      "value": "spotify:pause",
+      "color": 0
+    },
+    {
+      "name": "Detener",
+      "icon": "Square",
+      "kind": "media",
+      "value": "spotify:stop",
+      "color": 0
+    },
+    {
+      "name": "Perilla de pistas",
+      "icon": "Disc3",
+      "kind": "media",
+      "value": "spotify:play",
+      "color": 5,
+      "encoder": true,
+      "keypad": false,
+      "mode": "tracks"
+    },
+    {
+      "name": "Perilla de tiempo",
+      "icon": "Timer",
+      "kind": "media",
+      "value": "spotify:play",
+      "color": 5,
+      "encoder": true,
+      "keypad": false,
+      "mode": "scrub"
+    }
+  ]
+}

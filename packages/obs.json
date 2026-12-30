@@ -1,0 +1,29 @@
+{
+  "slug": "obs",
+  "name": "OBS Studio",
+  "icon": "Video",
+  "version": "1.0",
+  "items": [
+    { "name": "Grabar", "icon": "Circle", "kind": "obs", "value": "record|toggle", "color": 3 },
+    { "name": "Pausar grabación", "icon": "Pause", "kind": "obs", "value": "recordPause|toggle", "color": 4 },
+    { "name": "Marcador de capítulo", "icon": "Bookmark", "kind": "obs", "value": "recordChapter|", "color": 1 },
+    { "name": "Stream", "icon": "Radio", "kind": "obs", "value": "stream|toggle", "color": 3 },
+    { "name": "Cámara virtual", "icon": "Camera", "kind": "obs", "value": "virtualCam|toggle", "color": 1 },
+    { "name": "Búfer de repetición", "icon": "RotateCcw", "kind": "obs", "value": "replayBuffer|toggle", "color": 7 },
+    { "name": "Guardar repetición", "icon": "Save", "kind": "obs", "value": "replaySave|", "color": 5 },
+    { "name": "Cambiar escena", "icon": "Monitor", "kind": "obs", "value": "scene||program", "color": 1 },
+    { "name": "Colección de escenas", "icon": "Layers", "kind": "obs", "value": "sceneCollection|", "color": 7 },
+    { "name": "Perfil de OBS", "icon": "User", "kind": "obs", "value": "profile|", "color": 7 },
+    { "name": "Visibilidad de fuente", "icon": "Eye", "kind": "obs", "value": "sourceVisibility|||toggle", "color": 2 },
+    { "name": "Silenciar audio OBS", "icon": "MicOff", "kind": "obs", "value": "audioMute||toggle", "color": 3 },
+    { "name": "Subir volumen OBS", "icon": "Volume2", "kind": "obs", "value": "audioVolume||up|5", "color": 5 },
+    { "name": "Bajar volumen OBS", "icon": "Volume1", "kind": "obs", "value": "audioVolume||down|5", "color": 4 },
+    { "name": "Fijar volumen OBS", "icon": "SlidersHorizontal", "kind": "obs", "value": "audioVolume||set|80", "color": 1 },
+    { "name": "Control multimedia", "icon": "Play", "kind": "obs", "value": "mediaControl||play", "color": 5 },
+    { "name": "Modo Estudio", "icon": "PanelsTopLeft", "kind": "obs", "value": "studioMode|toggle", "color": 7 },
+    { "name": "Transición (Estudio)", "icon": "ArrowRight", "kind": "obs", "value": "transitionStudio|", "color": 2 },
+    { "name": "Transición de escena", "icon": "Sparkles", "kind": "obs", "value": "transition||300", "color": 7 },
+    { "name": "Filtro de fuente", "icon": "SlidersHorizontal", "kind": "obs", "value": "filter|||toggle", "color": 2 },
+    { "name": "Captura de pantalla", "icon": "Scan", "kind": "obs", "value": "screenshot|", "color": 4 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "reactions",
+  "name": "Clips de audio",
+  "category": "Sonidos",
+  "version": "1.0.2",
+  "origin": "Oficial",
+  "kind": "dependency",
+  "description": "Colección de sonidos y reacciones locales con Sound Sampler.",
+  "dependency": "sampler",
+  "schema": 1
+}

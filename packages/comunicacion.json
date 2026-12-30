@@ -1,0 +1,11 @@
+{
+  "slug": "comunicacion",
+  "name": "Comunicación",
+  "category": "Perfiles",
+  "version": "1.0.2",
+  "origin": "Oficial",
+  "kind": "profile",
+  "description": "Perfil con voces y efectos pensados para Voicemod.",
+  "dependency": "voicemod",
+  "schema": 1
+}
